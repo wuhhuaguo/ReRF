@@ -2,8 +2,9 @@
 
 Official PyTorch reference implementation of **ReRF** (*Teacher-Guided Recovery of Rare-Finding Recognition in Pruned Medical Image Classifiers*, submitted to *Biomedical Signal Processing and Control*).
 
-**Authors:** Boheng Li, Xueyu Liu, Rui Wang  
-**Affiliation:** Taiyuan University of Technology, Taiyuan, China
+**Authors:** Boheng Li, Bochao Yao, Ziyi Zhu, Jingwen Yao, Xueya Ren, Xueyu Liu\*, Rui Wang\* (\*Corresponding authors)  
+**Affiliation:** Taiyuan University of Technology, Taiyuan 030024, China  
+**Contact:** `liuxueyu@tyut.edu.cn`, `wangrui04@tyut.edu.cn`
 
 ## Overview
 
@@ -61,7 +62,7 @@ If you find this repository helpful in your research, please cite:
 ```bibtex
 @article{li2026rerf,
   title   = {Teacher-Guided Recovery of Rare-Finding Recognition in Pruned Medical Image Classifiers},
-  author  = {Li, Boheng and Liu, Xueyu and Wang, Rui},
+  author  = {Li, Boheng and Yao, Bochao and Zhu, Ziyi and Yao, Jingwen and Ren, Xueya and Liu, Xueyu and Wang, Rui},
   journal = {Biomedical Signal Processing and Control},
   year    = {2026}
 }
